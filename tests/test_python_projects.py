@@ -31,7 +31,7 @@ number_pattern = load_module(
     "number_pattern_project",
 )
 rpg_calculator = load_module(
-    "functions-and-logic/rpg-calculator.py",
+    "functions-and-logic/rpg-character-calculator.py",
     "rpg_calculator_project",
 )
 configuration = load_module(
