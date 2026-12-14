@@ -1,49 +1,116 @@
-# Python Tutorial Projects
+# Python Tutorial and Practice Projects
 
-A collection of small Python exercises and guided projects assembled from practical programming sessions. The examples demonstrate foundational Python concepts and progressively introduce functions, object-oriented programming, data validation, file handling, and basic networking.
+A collection of Python programs I developed while learning, practising, and teaching Python.
 
-> **Attribution note:** This repository is a curated collection of tutorial work. Individual student authorship or contribution has not been assigned in this version. Add accurate contributor credits only after confirming each person's contribution and obtaining their permission to be publicly named.
+This repository brings together small projects and practical examples created at different stages of my Python learning journey. Some were inspired by exercises and challenges from freeCodeCamp, while others were prepared or adapted as demonstrations when teaching Python concepts.
 
-## Project areas
+The projects are intended to show how I have applied Python fundamentals to practical problems, experimented with different programming ideas, and developed examples that can help learners understand how code works.
 
-| Folder | Topics and examples |
-|---|---|
-| `fundamentals/` | Variables, arithmetic, conditionals, exceptions, imports, and simple calculators |
-| `functions-and-logic/` | Functions, validation, string manipulation, algorithms, and configuration dictionaries |
-| `object-oriented-programming/` | Classes, objects, encapsulation, budgets, inventories, email simulation, and trackers |
-| `data-and-file-handling/` | Structured record validation and reading/writing text files |
-| `networking-and-security/` | A basic TCP port-scanning exercise, configured to target localhost by default |
+> **About the work:** These are my own implementations and learning exercises. Where a project was inspired by a course exercise or learning prompt, I use it as a practice example rather than presenting the original prompt or course as my own.
 
-## Requirements
+## Projects
 
-- Python 3.10 or later is recommended.
-- The projects use the Python standard library; no third-party packages are required.
+The repository currently contains examples covering several areas of Python:
 
-## Running a project
+### 1. Python fundamentals and problem-solving
 
-Open a terminal in the repository and run an individual script, for example:
+- A Bill Splitter
+- A Movie Ticket Booking Calculator
+- A Travel Weather Planner
+- An RPG Calculator
+- A Number Pattern Generator
+- A Caesar Cipher Text Program
+- A Report Card Printer
+
+### 2. Functions, logic, and validation
+
+- Debugging an ISBN Validator
+- Medical Data Validator
+- Password Strength Analyzer
+- PIN Extractor
+- Errors and Exceptions
+- Functions
+
+### 3. Object-oriented programming
+
+- Build a Planet Class
+- Employee Profile Generator
+- Game Character Tracker
+- Musical Instrument Inventory
+
+### 4. Files, modules, and configuration
+
+- Working with Files
+- Modules
+- User Configuration Manager
+- Budget App
+- Salary Tracker
+
+### 5. Networking and practical security
+
+- Port Scanner
+- Email Simulator
+
+Some projects may touch more than one topic. The groupings above are intended as a convenient guide, not a strict classification.
+
+## Getting started
+
+Most files are standalone Python scripts.
+
+1. Install Python 3.
+2. Clone or download this repository.
+3. Open a terminal in the project folder.
+4. Run a script with Python. For example:
 
 ```bash
-python fundamentals/bill-splitter.py
-python object-oriented-programming/email-simulator.py
+python "A bill splitter.py"
 ```
 
-Some scripts request keyboard input. Others run with sample values. Run each script independently.
+On some systems, use `python3` instead of `python`.
 
-## Responsible-use and privacy notes
+Individual scripts may request input in the terminal. Read the prompts and enter the requested values.
 
-- The port scanner defaults to `127.0.0.1` (your own computer). Do not change the target to another system unless you own it or have explicit authorization to test it.
-- Sample names in the file-handling exercise have been anonymized. Medical records in the validation exercise are illustrative sample data, not real patient records.
-- Do not add student names, email addresses, student IDs, grades, private datasets, credentials, or other personal information without a clear need and appropriate permission.
+## Learning areas
 
-## Quality notes
+Working through these examples provides practice with concepts such as:
 
-- The ISBN validator contained a syntax/indentation error and an incorrect length check in the supplied archive; these were corrected so the script can run.
-- The scripts have been checked for Python syntax after preparation. This is a structural check, not a claim that every exercise has been fully tested against all expected outputs.
-- Some exercises are intentionally simple learning examples and can be extended with tests, clearer input handling, and additional documentation.
+- Variables, data types, operators, and expressions
+- Conditional statements and loops
+- Functions and reusable logic
+- Strings and basic text processing
+- Input validation and exception handling
+- Classes and objects
+- Reading and writing files
+- Modules and program organisation
+- Basic networking concepts
 
-## Suggested next improvements
+The exact concepts used vary from project to project.
 
-1. Add a short learning objective and usage example to each project.
-2. Add automated tests for the reusable functions and classes.
-3. Add confirmed contributor credits where appropriate.
+## How to use this repository
+
+If you are learning Python, try the following approach:
+
+1. Choose a project that matches your current level.
+2. Read the code and identify the concepts being used.
+3. Run the program and test it with different inputs.
+4. Change part of the program and observe what happens.
+5. Try rebuilding the project without looking at the original code.
+
+These examples can also serve as starting points for classroom demonstrations and independent practice.
+
+## Future improvements
+
+I intend to improve this collection over time by:
+
+- Adding a short learning objective and usage example to each project.
+- Including automated tests for suitable functions and classes.
+- Improving code organisation, input validation, and documentation where needed.
+- Adding further projects as I continue learning and teaching Python.
+
+## Author
+
+**David James**
+
+- GitHub: [@davidjamescs](https://github.com/davidjamescs)
+
+This repository reflects an ongoing learning and teaching journey. Suggestions and constructive feedback are welcome.
