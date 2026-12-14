@@ -1,3 +1,4 @@
+[![Python Project Tests](https://github.com/davidjamescs/python-tutorial-projects/actions/workflows/tests.yml/badge.svg)](https://github.com/davidjamescs/python-tutorial-projects/actions/workflows/tests.yml)
 # Python Tutorial and Practice Projects
 
 A collection of Python programs I developed while learning, practising, and teaching Python.
