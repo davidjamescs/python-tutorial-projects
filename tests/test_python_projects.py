@@ -1,6 +1,6 @@
 """Unit tests for selected Python learning projects.
 
-Run from the repository root with:
+Run from the repository root:
     python -m unittest discover -s tests -v
 """
 
@@ -8,13 +8,16 @@ import importlib.util
 from pathlib import Path
 import unittest
 
-
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def load_module(filename, module_name):
-    """Load a Python script by filename without requiring a package."""
-    file_path = ROOT / filename
+def load_module(relative_path, module_name):
+    """Load a project script by its repository-relative path."""
+    file_path = ROOT / relative_path
+    if not file_path.is_file():
+        raise FileNotFoundError(
+            f"Expected project script was not found: {file_path}"
+        )
     spec = importlib.util.spec_from_file_location(module_name, file_path)
     if spec is None or spec.loader is None:
         raise ImportError(f"Could not load {file_path}")
@@ -24,13 +27,16 @@ def load_module(filename, module_name):
 
 
 number_pattern = load_module(
-    "Number Pattern Generator.py", "number_pattern_project"
+    "functions-and-logic/number-pattern-generator.py",
+    "number_pattern_project",
 )
 rpg_calculator = load_module(
-    "An RPG Calculator.py", "rpg_calculator_project"
+    "functions-and-logic/rpg-calculator.py",
+    "rpg_calculator_project",
 )
 configuration = load_module(
-    "User Configuration Manager.py", "user_configuration_project"
+    "functions-and-logic/user-configuration-manager.py",
+    "user_configuration_project",
 )
 
 
